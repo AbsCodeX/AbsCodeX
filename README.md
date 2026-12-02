@@ -1,6 +1,6 @@
 # Abigail (`@AbsCodeX`)
 
-**Founder & Solo Systems Engineer · [StampedFi](https://stampedfi.com)** (`STAMPED Labs, Inc.`)
+**Founder & Solo Systems Engineer · [StampedFi](https://stampedfi.com)**
 
 [stampedfi.com](https://stampedfi.com) · [shopmythesis.com](https://shopmythesis.com) · [X (@stampedfi)](https://x.com/stampedfi) · [Founder X (@this_girl)](https://x.com/this_girl)
 
